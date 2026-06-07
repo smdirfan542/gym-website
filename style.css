@@ -1,0 +1,251 @@
+/* Main styling for gym website */
+/* Responsive layout adjustments */
+/* Hover effects and animations */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f0f0f;
+  color:white;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#000;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  color:#ff7b00;
+  font-size:30px;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+}
+
+.nav-links li{
+  margin-left:25px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ff7b00;
+}
+
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+.hero{
+  height:60vh;
+  background:url('images/gym1.jpg') center/cover no-repeat;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.hero h2{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  margin-bottom:25px;
+}
+
+button{
+  background:#ff7b00;
+  border:none;
+  color:white;
+  padding:12px 25px;
+  cursor:pointer;
+  transition:0.3s;
+  border-radius:5px;
+}
+
+button:hover{
+  transform:scale(1.05);
+  background:white;
+  color:black;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:40px;
+}
+
+.features,
+.plans,
+.testimonial,
+.page-content,
+.classes-grid,
+.contact-section{
+  padding:80px 8%;
+}
+
+.feature-grid,
+.plan-container,
+.classes-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card,
+.plan,
+.large-card{
+  background:#1b1b1b;
+  padding:30px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover,
+.plan:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(255,123,0,0.5);
+}
+
+.popular{
+  border:2px solid #ff7b00;
+}
+
+.popular span{
+  display:inline-block;
+  margin-bottom:10px;
+  color:#ff7b00;
+}
+
+.page-banner{
+  padding:100px 20px;
+  text-align:center;
+  background:#161616;
+}
+
+.page-banner h2{
+  font-size:45px;
+}
+
+.trainer-section{
+  display:flex;
+  gap:30px;
+  align-items:center;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.trainer-section img{
+  width:350px;
+  border-radius:10px;
+}
+
+form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+}
+
+form input,
+form textarea{
+  margin:12px 0;
+  padding:14px;
+  border:none;
+  border-radius:5px;
+}
+
+form textarea{
+  height:140px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:black;
+}
+
+#topBtn{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  padding:12px 15px;
+  display:none;
+}
+
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:80px;
+    right:0;
+    background:black;
+    width:220px;
+    flex-direction:column;
+    display:none;
+    padding:20px;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .nav-links li{
+    margin:15px 0;
+  }
+
+  .hero h2{
+    font-size:40px;
+  }
+
+  .trainer-section{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .trainer-section img{
+    width:100%;
+  }
+}
